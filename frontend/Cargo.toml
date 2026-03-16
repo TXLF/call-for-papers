@@ -5,8 +5,8 @@ edition = "2021"
 
 [dependencies]
 # Yew framework
-yew = { version = "0.22", features = ["csr"] }
-yew-router = "0.19"
+yew = { version = "0.23", features = ["csr"] }
+yew-router = "0.20"
 
 # HTTP client
 gloo-net = "0.6"
